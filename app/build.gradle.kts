@@ -49,7 +49,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "tv.own.owntv"
+        applicationId = "com.personal.yt7 tv"
         minSdk = 26
         targetSdk = 36
         // CI injects both from the git tag (see .github/workflows/android.yml): 5.3.0 is 503000, and the
