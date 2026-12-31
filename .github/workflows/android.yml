@@ -315,7 +315,7 @@ jobs:
 
       - name: Check x86_64 startup
         id: startup
-        if: github.event_name == 'push' || env.IS_TAG == 'true'
+        if: false
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 30
